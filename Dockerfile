@@ -38,6 +38,7 @@ LABEL org.opencontainers.image.source="https://github.com/Sandeep-Hipparagi/Infe
       org.opencontainers.image.description="Sub-millisecond 2D model-tier and reasoning-effort routing for LLM inference" \
       org.opencontainers.image.licenses="Apache-2.0" \
       org.opencontainers.image.title="Pareto Router" \
+      org.opencontainers.image.url="https://github.com/Sandeep-Hipparagi/Inference-Pareto-Router" \
       org.opencontainers.image.version="0.1.2"
 
 ENTRYPOINT ["pareto-router"]
